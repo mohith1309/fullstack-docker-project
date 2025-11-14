@@ -1,0 +1,12 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"/><title>Submissions</title></head>
+<body>
+  <h1>Submissions</h1>
+  <ul>
+    <% submissions.forEach(s => { %>
+      <li><strong><%= s.name %></strong> (<%= s.email %>) - <%= s.date.toISOString() %><br/> <%= s.message %></li>
+    <% }) %>
+  </ul>
+</body>
+</html>
